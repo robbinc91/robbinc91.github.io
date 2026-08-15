@@ -11,6 +11,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         I am a researcher and full-stack developer committed to leveraging artificial intelligence to <strong>advance healthcare and brain research</strong>. 
         My work bridges the gap between deep learning and clinical application, specializing in brain MRI processing, 3D visualization, and automated disease detection.
     </p>
+    <img class="hero-visual" src="{{ '/assets/images/hero-brain.png' | relative_url }}" alt="3D volume rendering of a human brain from MRI data" width="816" height="816" fetchpriority="high">
 </div>
 
 <section id="specializations">
@@ -51,6 +52,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
     <div class="project-list">
     
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/mipaim-unet.png' | relative_url }}" alt="Brain MRI slice with red and green segmentation overlay" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/mipaim_unet">MIPAIM-UNET</a></span>
             </div>
@@ -59,6 +61,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/qcnn.png' | relative_url }}" alt="Standard and quaternion-processed brain MRI slices side by side" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/cnn_vs_qcnn_medical_imaging">CNN vs. QCNN Medical Imaging</a></span>
             </div>
@@ -67,6 +70,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/neuro-code-utils.png' | relative_url }}" alt="3D brain mesh with highlighted subcortical regions" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/neuro_code_utils">Neuro Code Utils</a></span>
             </div>
@@ -75,6 +79,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/mri-viewer.png' | relative_url }}" alt="3D MRI volume viewer interface with slice planes" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/advanced-3d-mri-viewer">Advanced 3D MRI Viewer</a></span>
             </div>
@@ -83,6 +88,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/cecadcam.png' | relative_url }}" alt="CNC machining center in an engineering workshop" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/cecadcam-info">CE CAD/CAM Info</a></span>
                 <a href="https://cecadcam-uho.netlify.app/" target="_blank" class="project-btn">Live Preview</a>
@@ -92,6 +98,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/coj.png' | relative_url }}" alt="Terminal showing an accepted competitive programming solution" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/coj-solutions">COJ solutions</a></span>
             </div>
@@ -100,6 +107,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/nlp.png' | relative_url }}" alt="Document text with colored word segmentation highlights" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/himm-crf-nlp-text-segmentation">CRF and HMM for NLP</a></span>
             </div>
@@ -108,6 +116,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         </div>
 
         <div class="project-card">
+            <img class="project-card-img" src="{{ '/assets/images/rust.png' | relative_url }}" alt="Terminal displaying Rust source code" width="1088" height="608" loading="lazy">
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/sololearn-rust">Rust learning journey</a></span>
             </div>

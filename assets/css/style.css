@@ -465,6 +465,61 @@ section {
     text-shadow: 0 1px 24px rgba(0, 20, 40, 0.55);
 }
 
+/* ===== Highlights ===== */
+section.highlights {
+    padding: 2.25rem 0;
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.highlight-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-btn);
+    padding: 1.25rem 1.35rem;
+    transition: border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.highlight-card:hover {
+    border-color: var(--accent-bright);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.highlight-label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 650;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+}
+
+.highlight-card p {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* ===== Section head (title + action) ===== */
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.section-head h2 {
+    margin: 0;
+}
+
 /* ===== Card images ===== */
 .project-card-img {
     width: 100%;
@@ -892,6 +947,15 @@ hr {
         height: 140px;
     }
 
+    .highlights {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
     h2 {
         font-size: 1.2rem;
     }
@@ -904,7 +968,18 @@ hr {
         grid-template-columns: 1fr;
     }
 
+    .pub-item {
+        padding: 1rem 0;
+    }
+
     .page > h1:first-child {
         padding-top: 2.5rem;
+    }
+}
+
+/* ===== Narrow screens ===== */
+@media (max-width: 480px) {
+    .highlights {
+        grid-template-columns: 1fr;
     }
 }

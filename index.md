@@ -15,6 +15,25 @@ description: AI Medical Imaging & 3D Data Processing Specialist
     </p>
 </div>
 
+<section id="highlights" class="highlights">
+    <div class="highlight-card">
+        <div class="highlight-label">National Award 2024</div>
+        <p>Annual National Award of the Cuban Academy of Sciences (conferred 2025) for pioneering the use of deep learning to quantify brain structure reduction in SCA2.</p>
+    </div>
+    <div class="highlight-card">
+        <div class="highlight-label">Associate Researcher</div>
+        <p>Scientific Degree of Associate Researcher, Universidad de Ciencias Médicas Holguín (2026).</p>
+    </div>
+    <div class="highlight-card">
+        <div class="highlight-label">Peer Reviewer</div>
+        <p>BMC Medical Imaging (2025), Neural Computing and Applications (2023–2025), The Cerebellum (2023).</p>
+    </div>
+    <div class="highlight-card">
+        <div class="highlight-label">Full Professor &amp; Director</div>
+        <p>Faculty of Engineering, Universidad de Holguín, and Director of the Centre for CADCAM Studies (2015–present).</p>
+    </div>
+</section>
+
 <section id="specializations">
     <h2>Core Specializations</h2>
     <div class="skills-grid">
@@ -163,6 +182,33 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         <a href="https://doi.org/DOI:10.1007/978-3-030-89691-1_11"><img src="https://zenodo.org/badge/DOI/DOI:10.1007/978-3-030-89691-1_11.svg" alt="DOI"></a>
     </div>
 
+</section>
+
+<section id="talks">
+    <div class="section-head">
+        <h2>Presentations</h2>
+        <a class="project-btn" href="{{ '/assets/pdf/cv.pdf' | relative_url }}" download>Download CV (PDF)</a>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-title">Brainstem Segmentation in 3D MRI using Quaternion-Valued CNNs</div>
+        <div class="pub-journal">XII Jornadas de I+D+i, Seville, Spain (Oct 2025)</div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-title">AI tools for MRI segmentation</div>
+        <div class="pub-journal">Exociencia Holguín, Cuba (May 2025)</div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-title">Comparing thalamic volumetry in a Cuban SCA2 cohort using atlas-based segmentation</div>
+        <div class="pub-journal">X Jornada de Investigación, Desarrollo e Innovación, Seville, Spain (Oct 2023)</div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-title">Automating SCAs characterization: ConvNets for human cerebellum segmentation</div>
+        <div class="pub-journal">X Convención Científica Internacional, Matanzas, Cuba (Apr 2021)</div>
+    </div>
 </section>
 
 <section id="contact">

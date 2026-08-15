@@ -5,7 +5,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 ---
 
 <div class="intro-container">
-    <h1>Hello, I'm Robin.</h1>
+    <h1>Hello, I'm <em>Robin.</em></h1>
     <p class="intro-role">AI Medical Imaging | 3D Data Processing | Neuroscience Research</p>
     <p>
         I am a researcher and full-stack developer committed to leveraging artificial intelligence to <strong>advance healthcare and brain research</strong>. 
@@ -14,7 +14,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 </div>
 
 <section id="specializations">
-    <h2>🎯 Core Specializations</h2>
+    <h2>Core Specializations</h2>
     <div class="skills-grid">
         <div class="skill-category">
             <h3>Medical Imaging & AI</h3>
@@ -46,7 +46,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 </section>
 
 <section id="projects">
-    <h2>🚀 Featured Projects</h2>
+    <h2>Featured Projects</h2>
     
     <div class="project-list">
     
@@ -55,7 +55,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/mipaim_unet">MIPAIM-UNET</a></span>
             </div>
             <p>Advanced 3D UNet architectures designed for precise <strong>brain MRI segmentation</strong> tailored for clinical research applications.</p>
-            <div class="project-tech">Python • TensorFlow • Keras • 3D CNN</div>
+            <div class="project-tech">Python / TensorFlow / Keras / 3D CNN</div>
         </div>
 
         <div class="project-card">
@@ -63,7 +63,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/cnn_vs_qcnn_medical_imaging">CNN vs. QCNN Medical Imaging</a></span>
             </div>
             <p>A comparative study and implementation of traditional UNet versus <strong>Quaternion-based UNet</strong> for enhanced medical image segmentation performance.</p>
-            <div class="project-tech">Python • TensorFlow • QCNN • Research</div>
+            <div class="project-tech">Python / TensorFlow / QCNN / Research</div>
         </div>
 
         <div class="project-card">
@@ -71,7 +71,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/neuro_code_utils">Neuro Code Utils</a></span>
             </div>
             <p>A comprehensive toolkit for neuroscience deep learning, featuring utilities for image preprocessing, model conversion, and statistical analysis.</p>
-            <div class="project-tech">PyTorch • ANTsPy • ONNX • TensorFlow</div>
+            <div class="project-tech">PyTorch / ANTsPy / ONNX / TensorFlow</div>
         </div>
 
         <div class="project-card">
@@ -79,7 +79,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/advanced-3d-mri-viewer">Advanced 3D MRI Viewer</a></span>
             </div>
             <p>Interactive desktop application for 3D visualization of MRI data, supporting real-time rendering and segmentation overlays.</p>
-            <div class="project-tech">Python • PyQt5 • VTK • NiBabel</div>
+            <div class="project-tech">Python / PyQt5 / VTK / NiBabel</div>
         </div>
 
         <div class="project-card">
@@ -88,7 +88,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <a href="https://cecadcam-uho.netlify.app/" target="_blank" class="project-btn">Live Preview</a>
             </div>
             <p>Informational website for the Suty Center CAD/CAM at the University of Holguín.</p>
-            <div class="project-tech">HTML5 • CSS3 • JavaScript</div>
+            <div class="project-tech">HTML5 / CSS3 / JavaScript</div>
         </div>
 
         <div class="project-card">
@@ -96,7 +96,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/coj-solutions">COJ solutions</a></span>
             </div>
             <p>My accepted solutions for the competitive programming problems from the Caribbean Online Judge (COJ).</p>
-            <div class="project-tech">C++ • C • Python • Java</div>
+            <div class="project-tech">C++ / C / Python / Java</div>
         </div>
 
         <div class="project-card">
@@ -104,7 +104,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/himm-crf-nlp-text-segmentation">CRF and HMM for NLP</a></span>
             </div>
             <p>A very old implementation of Hidden Markov Models (HMM) and Conditional Random Fields (CRF) for multilingual text segmentation.</p>
-            <div class="project-tech">NLP • HMM • CRF • Python • NumPy</div>
+            <div class="project-tech">NLP / HMM / CRF / Python / NumPy</div>
         </div>
 
         <div class="project-card">
@@ -112,7 +112,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <span class="project-title"><a href="https://github.com/robbinc91/sololearn-rust">Rust learning journey</a></span>
             </div>
             <p>Rust Learning Journey.</p>
-            <div class="project-tech">Rust • Learning</div>
+            <div class="project-tech">Rust / Learning</div>
         </div>
         
     </div>
@@ -121,7 +121,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 </section>
 
 <section id="publications">
-    <h2>📚 Selected Publications</h2>
+    <h2>Selected Publications</h2>
     
     <div class="pub-item">
         <div class="pub-title">Deep Learning-Based Assessment of Brainstem Volume Changes in Spinocerebellar Ataxia Type 2 (SCA2): A Study on Patients and Preclinical Subjects</div>
@@ -156,15 +156,27 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 </section>
 
 <section id="contact">
-    <h2>📫 Connect</h2>
+    <h2>Connect</h2>
     <p>
         Open to collaborations in medical AI, neuroimaging research, and 3D data analysis.
     </p>
     <div class="contact-links">
-        <a href="mailto:robbinc91@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-28a745?logo=gmail&logoColor=white&style=flat-square" alt="Email"></a>
-        <a href="https://github.com/robbinc91"><img src="https://img.shields.io/badge/GitHub-robbinc91-181717?logo=github&logoColor=white&style=flat-square" alt="GitHub"></a>
-        <a href="https://linkedin.com/in/robin-cabeza-ruiz-50575b113/"><img src="https://img.shields.io/badge/LinkedIn-Robin_Cabeza-0077B5?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn"></a>
-        <a href="https://scholar.google.com/citations?user=MAtFl38AAAAJ&hl"><img src="https://img.shields.io/badge/Google_Scholar-Citations-4285F4?logo=googlescholar&logoColor=white&style=flat-square" alt="Google Scholar"></a>
+        <a class="contact-btn" href="mailto:robbinc91@gmail.com">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+            Email
+        </a>
+        <a class="contact-btn" href="https://github.com/robbinc91">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+        </a>
+        <a class="contact-btn" href="https://linkedin.com/in/robin-cabeza-ruiz-50575b113/">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+        </a>
+        <a class="contact-btn" href="https://scholar.google.com/citations?user=MAtFl38AAAAJ&hl">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+            Google Scholar
+        </a>
     </div>
 </section>
 

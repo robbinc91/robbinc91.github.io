@@ -5,13 +5,14 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 ---
 
 <div class="intro-container">
+    <img class="hero-bg" src="{{ '/assets/images/hero-banner.png' | relative_url }}" alt="" width="1088" height="608" fetchpriority="high" aria-hidden="true">
+    <div class="hero-overlay" aria-hidden="true"></div>
     <h1>Hello, I'm <em>Robin.</em></h1>
     <p class="intro-role">AI Medical Imaging | 3D Data Processing | Neuroscience Research</p>
     <p>
         I am a researcher and full-stack developer committed to leveraging artificial intelligence to <strong>advance healthcare and brain research</strong>. 
         My work bridges the gap between deep learning and clinical application, specializing in brain MRI processing, 3D visualization, and automated disease detection.
     </p>
-    <img class="hero-visual" src="{{ '/assets/images/hero-brain.png' | relative_url }}" alt="3D volume rendering of a human brain from MRI data" width="816" height="816" fetchpriority="high">
 </div>
 
 <section id="specializations">

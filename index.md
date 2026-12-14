@@ -128,6 +128,19 @@ description: AI Medical Imaging & 3D Data Processing Specialist
             <div class="project-tech">Python / PyQt5 / VTK / NiBabel</div>
         </div>
 
+        <div class="project-card project-card--lead" id="neuroscan-ai">
+            <div class="project-media">
+                <img class="project-card-img" src="{{ '/assets/images/neuroscan-ai.png' | relative_url }}" alt="NeuroScan AI window with axial, coronal, and sagittal MRI planes and a 3D segmentation surface" width="1361" height="736" loading="lazy">
+            </div>
+            <div class="project-body">
+                <div class="project-header">
+                    <span class="project-title"><a href="https://github.com/robbinc91/neuroscan-ai">NeuroScan AI</a></span>
+                </div>
+                <p>Desktop application for advanced MRI analysis. It opens NIfTI and DICOM volumes, with orthogonal and 3D views, local processing, and segmentation.</p>
+                <div class="project-tech">Electron / React / TypeScript</div>
+            </div>
+        </div>
+
         <div class="project-card project-card--lead" id="renewable-energy">
             <div class="project-media">
                 <img class="project-card-img" src="{{ '/assets/images/energy.png' | relative_url }}" alt="Technical plate with a sun, a three-blade rotor, and a row of generation bars" width="1088" height="608" loading="lazy">

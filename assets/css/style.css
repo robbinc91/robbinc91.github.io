@@ -1115,6 +1115,7 @@ pre {
 .project-card.visible:nth-child(8) { transition-delay: 0.2s; }
 .project-card.visible:nth-child(9) { transition-delay: 0.24s; }
 .project-card.visible:nth-child(10) { transition-delay: 0.28s; }
+.project-card.visible:nth-child(11) { transition-delay: 0.32s; }
 
 .pub-item.visible:nth-child(n + 2) { transition-delay: 0.05s; }
 .skill-category.visible:nth-child(2) { transition-delay: 0.06s; }

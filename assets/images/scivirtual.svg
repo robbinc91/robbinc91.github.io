@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1088 608" role="img" aria-labelledby="svTitle svDesc">
+  <title id="svTitle">SciVirtual plate</title>
+  <desc id="svDesc">Technical drawing of a congress seal and a session program on a dark plate.</desc>
+  <defs>
+    <radialGradient id="svGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8fcebb" stop-opacity="0.22"/>
+      <stop offset="72%" stop-color="#8fcebb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1088" height="608" fill="#1a1612"/>
+  <g stroke="#f6f1e7" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 80H1088M0 160H1088M0 240H1088M0 320H1088M0 400H1088M0 480H1088M0 560H1088"/>
+    <path d="M136 0V608M272 0V608M408 0V608M544 0V608M680 0V608M816 0V608M952 0V608"/>
+  </g>
+  <circle cx="250" cy="300" r="150" fill="url(#svGlow)"/>
+  <g fill="none" stroke="#e7b59a" stroke-width="1.5" stroke-linecap="square">
+    <path d="M36 28V56M28 36H56"/>
+    <path d="M1052 28V56M1060 36H1032"/>
+    <path d="M36 580V552M28 572H56"/>
+    <path d="M1052 580V552M1060 572H1032"/>
+  </g>
+  <g fill="none" stroke="#e7b59a" stroke-linecap="square">
+    <circle cx="250" cy="300" r="88" stroke-width="1.6"/>
+    <circle cx="250" cy="300" r="64" stroke-width="1" opacity="0.55"/>
+    <path stroke="#8fcebb" stroke-width="1.4" d="M186 300H314M250 236V364"/>
+    <path stroke-width="1.3" d="M214 264L250 300L286 264M214 336L250 300L286 336"/>
+  </g>
+  <circle cx="250" cy="300" r="4" fill="#e7b59a"/>
+  <path d="M470 168V468" stroke="#f6f1e7" stroke-opacity="0.4" stroke-width="1"/>
+  <g fill="none" stroke-linecap="square">
+    <path stroke="#8fcebb" stroke-width="8" d="M490 188H860"/>
+    <path stroke="#e7b59a" stroke-width="8" d="M490 244H720"/>
+    <path stroke="#3d8f78" stroke-width="8" d="M490 300H800"/>
+    <path stroke="#c46a45" stroke-width="8" d="M490 356H640"/>
+    <path stroke="#8fcebb" stroke-width="8" d="M490 412H910"/>
+  </g>
+  <g fill="#f6f1e7">
+    <circle cx="470" cy="188" r="4"/>
+    <circle cx="470" cy="244" r="4"/>
+    <circle cx="470" cy="300" r="4"/>
+    <circle cx="470" cy="356" r="4"/>
+    <circle cx="470" cy="412" r="4"/>
+  </g>
+  <text x="48" y="78" fill="#e7b59a" font-family="ui-monospace, Cascadia Mono, Consolas, monospace" font-size="15" letter-spacing="3.5">SCIVIRTUAL</text>
+  <text x="48" y="548" fill="#f6f1e7" fill-opacity="0.62" font-family="ui-monospace, Cascadia Mono, Consolas, monospace" font-size="13" letter-spacing="2.4">CONGRESS  ·  COURSE  ·  RECORD</text>
+</svg>

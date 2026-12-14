@@ -5,8 +5,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0c0a09" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f3eee6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)">
     <title>{{ page.title }} | {{ site.title }}</title>
 
     {% seo %}
@@ -22,15 +22,15 @@
         })();
     </script>
 
-    <!-- Theme CSS -->
+    <link rel="preload" href="{{ '/assets/fonts/fraunces-latin-wght-italic.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 </head>
 
 <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
         <div class="header-inner">
-            <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+            <a class="site-title" href="{{ '/' | relative_url }}"><span class="site-mark" aria-hidden="true">RC</span> Robin Cabeza</a>
 
             <nav class="nav" id="nav" aria-label="Primary">
                 <a href="{{ '/' | relative_url }}">Home</a>
@@ -61,7 +61,7 @@
         </div>
     </header>
 
-    <main class="page">
+    <main class="page" id="content">
         {{ content }}
         <footer class="site-footer">
             <p>&copy; {{ "now" | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
@@ -73,7 +73,6 @@
         (function () {
             const toggle = document.getElementById('theme-toggle');
             const html = document.documentElement;
-            const themeColor = document.querySelector('meta[name="theme-color"]');
 
             function applyTheme(dark) {
                 if (dark) {
@@ -81,9 +80,9 @@
                 } else {
                     html.removeAttribute('data-theme');
                 }
-                if (themeColor) {
-                    themeColor.setAttribute('content', dark ? '#0c0a09' : '#fafaf9');
-                }
+                document.querySelectorAll('meta[name="theme-color"]').forEach(function (tag) {
+                    tag.setAttribute('content', dark ? '#14110e' : '#f3eee6');
+                });
             }
 
             if (toggle) {

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1088 608" role="img" aria-labelledby="reTitle reDesc">
+  <title id="reTitle">Renewable energy plate</title>
+  <desc id="reDesc">Technical drawing of a sun, a three-blade rotor, and a row of generation bars on a dark plate.</desc>
+  <defs>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e7b59a" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#e7b59a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="barShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d2c2"/>
+      <stop offset="100%" stop-color="#c46a45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1088" height="608" fill="#1a1612"/>
+  <g stroke="#f6f1e7" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 80H1088M0 160H1088M0 240H1088M0 320H1088M0 400H1088M0 480H1088M0 560H1088"/>
+    <path d="M136 0V608M272 0V608M408 0V608M544 0V608M680 0V608M816 0V608M952 0V608"/>
+  </g>
+  <circle cx="250" cy="268" r="150" fill="url(#sunGlow)"/>
+  <g fill="none" stroke="#e7b59a" stroke-width="1.5" stroke-linecap="square">
+    <path d="M36 28V56M28 36H56"/>
+    <path d="M1052 28V56M1060 36H1032"/>
+    <path d="M36 580V552M28 572H56"/>
+    <path d="M1052 580V552M1060 572H1032"/>
+  </g>
+  <g fill="none" stroke="#e7b59a" stroke-linecap="square">
+    <circle cx="250" cy="268" r="78" stroke-width="1.6"/>
+    <circle cx="250" cy="268" r="46" stroke-width="1" opacity="0.55"/>
+    <path stroke-width="1.4" d="M250 158V176M250 360V378M140 268H158M342 268H360M172 190L185 203M328 346L315 333M172 346L185 333M328 190L315 203"/>
+  </g>
+  <circle cx="250" cy="268" r="5" fill="#e7b59a"/>
+  <g fill="none" stroke="#8fcebb" stroke-width="1.6" stroke-linecap="round">
+    <path d="M430 300 L430 214"/>
+    <path d="M430 300 L504 346"/>
+    <path d="M430 300 L356 346"/>
+    <circle cx="430" cy="300" r="10"/>
+  </g>
+  <circle cx="430" cy="300" r="3.5" fill="#8fcebb"/>
+  <path d="M120 456H980" stroke="#f6f1e7" stroke-opacity="0.45" stroke-width="1"/>
+  <g>
+    <rect x="548" y="386" width="40" height="70" fill="#2f6f5e"/>
+    <rect x="612" y="316" width="40" height="140" fill="url(#barShade)"/>
+    <rect x="676" y="356" width="40" height="100" fill="#3d8f78"/>
+    <rect x="740" y="246" width="40" height="210" fill="#e7b59a"/>
+    <rect x="804" y="296" width="40" height="160" fill="#c46a45"/>
+    <rect x="868" y="206" width="40" height="250" fill="#2f6f5e"/>
+  </g>
+  <path d="M150 400C230 392 300 360 390 368C470 376 520 300 590 292C670 282 700 210 770 198C850 184 900 150 980 168" fill="none" stroke="#f6f1e7" stroke-width="1.6"/>
+  <g fill="#f6f1e7">
+    <circle cx="390" cy="368" r="3.2"/>
+    <circle cx="590" cy="292" r="3.2"/>
+    <circle cx="770" cy="198" r="3.2"/>
+    <circle cx="980" cy="168" r="3.2"/>
+  </g>
+  <text x="48" y="78" fill="#e7b59a" font-family="ui-monospace, Cascadia Mono, Consolas, monospace" font-size="15" letter-spacing="3.5">RENEWABLE MIX</text>
+  <text x="48" y="548" fill="#f6f1e7" fill-opacity="0.62" font-family="ui-monospace, Cascadia Mono, Consolas, monospace" font-size="13" letter-spacing="2.4">SUN  ·  ROTOR  ·  MIX</text>
+</svg>

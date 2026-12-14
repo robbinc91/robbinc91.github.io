@@ -130,7 +130,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 
         <div class="project-card project-card--lead" id="renewable-energy">
             <div class="project-media">
-                <img class="project-card-img" src="{{ '/assets/images/renewable-energy.svg' | relative_url }}" alt="Technical plate with a sun, a three-blade rotor, and a row of generation bars" width="1088" height="608" loading="lazy">
+                <img class="project-card-img" src="{{ '/assets/images/energy.png' | relative_url }}" alt="Technical plate with a sun, a three-blade rotor, and a row of generation bars" width="1088" height="608" loading="lazy">
             </div>
             <div class="project-body">
                 <div class="project-header">
@@ -146,7 +146,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 
         <div class="project-card project-card--lead" id="scivirtual">
             <div class="project-media">
-                <img class="project-card-img" src="{{ '/assets/images/scivirtual.svg' | relative_url }}" alt="Technical plate with a congress seal and a session program" width="1088" height="608" loading="lazy">
+                <img class="project-card-img" src="{{ '/assets/images/scivirtual.png' | relative_url }}" alt="Technical plate with a congress seal and a session program" width="1088" height="608" loading="lazy">
             </div>
             <div class="project-body">
                 <div class="project-header">

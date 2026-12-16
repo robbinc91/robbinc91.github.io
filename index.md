@@ -36,12 +36,12 @@ description: AI Medical Imaging & 3D Data Processing Specialist
     <div class="highlight-card">
         <div class="highlight-num">03</div>
         <div class="highlight-label">Peer Reviewer</div>
-        <p>BMC Medical Imaging (2025), Neural Computing and Applications (2023–2025), The Cerebellum (2023).</p>
+        <p>BMC Medical Imaging (2025), Neural Computing and Applications (2023–2026), The Cerebellum (2023).</p>
     </div>
     <div class="highlight-card">
         <div class="highlight-num">04</div>
         <div class="highlight-label">Full Professor &amp; Director</div>
-        <p>Faculty of Engineering, Universidad de Holguín, and Director of the Centre for CADCAM Studies (2015–present).</p>
+        <p>Faculty of Engineering, Universidad de Holguín (2015-present), and Director of the Centre for CADCAM Studies (2023–present).</p>
     </div>
 </section>
 

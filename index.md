@@ -148,7 +148,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
             <div class="project-body">
                 <div class="project-header">
                     <span class="project-title">Management of Renewable Energy Sources</span>
-                    <a class="project-btn" href="https://saint-pacifist-uneasy.ngrok-free.dev/" target="_blank" rel="noopener noreferrer">Live preview</a>
+                    <a class="project-btn" href="https://future-energy-management.netlify.app/" target="_blank" rel="noopener noreferrer">Live preview</a>
                 </div>
                 <p class="live-pip">Live</p>
                 <p>A live application for the management of renewable energy sources. The repository is private.</p>

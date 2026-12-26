@@ -1,9 +1,29 @@
-title: "Robin's Portfolio"
-description: "AI, Deep Learning & Systems Specialist | Computer Scientist"
+title: "Robin Cabeza Ruiz"
+description: "PhD AI Researcher — Brain MRI & Medical Imaging, 3D Computer Vision (PyTorch), Renewable Energy & Full-Stack Engineering."
+url: "https://robbinc91.github.io"
+author: "Robin Cabeza Ruiz"
 
 theme: jekyll-theme-primer
 plugins:
   - jekyll-seo-tag
+
+social:
+  name: "Robin Cabeza Ruiz"
+  links:
+    - "https://github.com/robbinc91"
+    - "https://orcid.org/0000-0003-4719-8264"
+    - "https://scholar.google.com/citations?user=MAtFl38AAAAJ"
+    - "https://www.researchgate.net/profile/Robin-Cabeza-Ruiz"
+    - "https://www.linkedin.com/in/robin-cabeza-ruiz-50575b113/"
+
+twitter:
+  card: summary_large_image
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/hero-banner.png
 
 # Markdown rendering
 markdown: kramdown

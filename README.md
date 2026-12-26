@@ -1,62 +1,49 @@
-# Robin's Portfolio
+# Robin Cabeza Ruiz — Portfolio
 
-Welcome to my technical portfolio. I am a developer and researcher with a specialized focus on **medical imaging, artificial intelligence, and 3D data processing**. My work primarily involves building deep learning models for brain MRI analysis, tissue segmentation, and 3D visualization.
+Source repository for [robbinc91.github.io](https://robbinc91.github.io), the personal portfolio and academic CV of **Dr. Robin Cabeza Ruiz** — PhD in Technical Sciences, AI Researcher (Brain MRI & 3D Computer Vision in PyTorch), Renewable Energy & Full-Stack Engineer.
 
-## 🛠️ Technical Specializations
+## Focus Areas
 
-- **Medical Imaging & AI**: Deep learning for brain MRI processing.
-- **3D Data Processing**: 3D Convolutional Neural Networks (CNNs), point cloud segmentation, and mesh processing.
-- **Programming & Tools**: Python, PyTorch, TensorFlow, Keras, Docker.
+- **AI & Medical Imaging**: Deep learning for brain MRI segmentation and neurodegenerative disease research (SCA2).
+- **3D Computer Vision**: PyTorch models for high-resolution 3D meshes, point clouds, and volumetric visualization.
+- **Renewable Energy**: Software tools and applied research supporting renewable-energy management.
+- **Full-Stack & Neuroscience Engineering**: React, Angular, TypeScript, .NET Core, Laravel, Electron, VTK, PyQt5, FastAPI, and Docker.
 
 ---
 
-## 🔬 Featured Projects
-### Brain MRI Analysis & Segmentation
+## Featured Projects
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| **[MIPAIM-UNET](https://github.com/robbinc91/mipaim_unet)** | Several applications of UNet for 3D brain MRI segmentation | Python, TensorFlow, Keras, 3D CNN |
-| **[CNN vs. QCNN](https://github.com/robbinc91/cnn_vs_qcnn_medical_imaging)** | Comparison of UNet and Quaternion-based UNet (QCNN) for Medical Image Segmentation | Python, TensorFlow, Keras, 3D CNN |
-| **[Neuro Code Utils](https://github.com/robbinc91/neuro_code_utils)** | A collection of Python utilities for deep learning applications in neuroscience | Python, Tensorflof, Keras, PyTorch, NiBabel, ANTsPy, PyROBEX, SciPy, NumPy, ONNX |
+| **[QCNN vs. CNN Medical Imaging](https://github.com/robbinc91/qcnn-vs-cnn-medical-imaging)** | 13-model benchmark of classical, quaternion, and quantum CNNs for 2D/3D brain MRI segmentation | Python, PyTorch, PennyLane, Qiskit |
+| **[MIPAIM-UNET](https://github.com/robbinc91/mipaim_unet)** | U-Net with attention and inception modules for 3D brain MRI segmentation | Python, TensorFlow, Keras, 3D CNN |
+| **[Neuro Code Utils](https://github.com/robbinc91/neuro_code_utils)** | Python utilities for deep learning applications in neuroscience | Python, TensorFlow, Keras, PyTorch, NiBabel, ANTsPy, PyROBEX, SciPy, NumPy, ONNX |
+| **[NeuroScan AI](https://github.com/robbinc91/neuroscan-ai)** | Desktop application for NIfTI/DICOM MRI viewing and segmentation | Electron, React, TypeScript |
+| **[Advanced 3D MRI Viewer](https://github.com/robbinc91/advanced-3d-mri-viewer)** | Desktop 3D MRI viewer with segmentation overlays | Python, PyQt5, VTK, NiBabel |
+| **[Management of Renewable Energy Sources](https://future-energy-management.netlify.app/)** | Web application for managing renewable energy sources (private repo) | Live preview |
+| **[SciVirtual](https://scivirtual.com/)** | Scientific virtual congress and conference hosting platform (private repo) | Live site |
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
-**🤖 Deep Learning:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-
-**🏥 Medical Imaging:** ![NiBabel](https://img.shields.io/badge/NiBabel-6A0DAD?style=flat&logo=python&logoColor=white) ![ANTsPy](https://img.shields.io/badge/ANTsPy-0077B6?style=flat&logo=brain&logoColor=white) ![PyROBEX](https://img.shields.io/badge/PyROBEX-DC143C?style=flat&logo=skull&logoColor=white) ![SciKit-Image](https://img.shields.io/badge/Scikit--Image-F37626?style=flat&logo=scikit-learn&logoColor=white)
-
-**🐍 Core Programming:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-**🚀 Infrastructure:** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+**AI / ML:** PyTorch · TensorFlow · Keras · ONNX · NumPy · SciPy  
+**Medical & 3D:** NiBabel · ANTsPy · PyROBEX · VTK · PyQt5 · scikit-image  
+**Full-Stack:** TypeScript · React · Angular · .NET Core · PHP / Laravel · Electron · FastAPI · WebRTC  
+**Infrastructure:** Docker · Git · Linux · Bash
 
 ---
 
-## 📈 GitHub Statistics
+## Connect
 
 <div align="center">
 
-![Robin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=robbinc91&show_icons=true&theme=default&bg_color=ffffff&title_color=0366d6&icon_color=0366d6&text_color=333333&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=robbinc91&layout=compact&theme=default&bg_color=ffffff&title_color=0366d6&text_color=333333&hide_border=true)
-
-</div>
-
-
-## 📫 Connect with Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/robbinc91)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/robin-cabeza-ruiz-50575b113/)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate)](https://www.researchgate.net/profile/Robin-Cabeza-Ruiz)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0000-0003-4719-8264)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0366d6?style=flat-square&logo=google-chrome)](https://robbinc91.github.io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail)](mailto:`robbinc91@gmail.com`)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f766e?style=flat-square&logo=google-chrome&logoColor=white)](https://robbinc91.github.io)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4719-8264)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MAtFl38AAAAJ)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Robin-Cabeza-Ruiz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robin-cabeza-ruiz-50575b113/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/robbinc91)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:robbinc91@gmail.com)
 
 </div>
-
----
-
-*This portfolio is continuously updated with new projects and contributions to the field of medical AI.*

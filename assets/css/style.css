@@ -1262,3 +1262,14 @@ pre {
         font-size: 1.05rem;
     }
 }
+
+/* ===== Experience date column ===== */
+#experience .pub-item {
+    grid-template-columns: 8.75rem minmax(0, 1fr);
+}
+
+@media (max-width: 860px) {
+    #experience .pub-item {
+        grid-template-columns: 1fr;
+    }
+}

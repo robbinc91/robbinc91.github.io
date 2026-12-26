@@ -1,17 +1,18 @@
 ---
 layout: default
-title: Robin's Portfolio
-description: AI Medical Imaging & 3D Data Processing Specialist
+title: Robin Cabeza Ruiz
+description: PhD AI Researcher — Brain MRI, 3D Computer Vision (PyTorch), Renewable Energy & Full-Stack Engineering
+image: /assets/images/hero-banner.png
 ---
 
 <div class="intro-container">
     <div class="intro-copy">
-        <p class="intro-kicker">Universidad de Holguín · Faculty of Engineering</p>
+        <p class="intro-kicker">PhD in Technical Sciences · Universidad de Holguín · Arcad</p>
         <h1><span class="hello">Hello, I'm</span><em>Robin.</em></h1>
-        <p class="intro-role">AI Medical Imaging · 3D Data Processing · Neuroscience Research</p>
+        <p class="intro-role">AI Brain Research · 3D Computer Vision · Renewable Energy · Full-Stack Engineering</p>
         <p>
-            I am a researcher and full-stack developer committed to leveraging artificial intelligence to <strong>advance healthcare and brain research</strong>.
-            My work bridges the gap between deep learning and clinical application, specializing in brain MRI processing, 3D visualization, and automated disease detection.
+            I am an AI researcher and full-stack software engineer who studies the <strong>human brain with artificial intelligence</strong>, publishes peer-reviewed scientific work, and investigates <strong>renewable-energy solutions</strong>.
+            My engineering work spans 3D computer vision in PyTorch (medical MRI volumes, meshes, and point clouds), scientific visualization tools, and production web and desktop applications.
         </p>
     </div>
     <figure class="hero-figure">
@@ -31,17 +32,17 @@ description: AI Medical Imaging & 3D Data Processing Specialist
     <div class="highlight-card">
         <div class="highlight-num">02</div>
         <div class="highlight-label">Associate Researcher</div>
-        <p>Scientific Degree of Associate Researcher, Universidad de Ciencias Médicas Holguín (2026).</p>
+        <p>Scientific Degree of Associate Researcher, Universidad de Ciencias Médicas de Holguín (2026).</p>
     </div>
     <div class="highlight-card">
         <div class="highlight-num">03</div>
         <div class="highlight-label">Peer Reviewer</div>
-        <p>BMC Medical Imaging (2025), Neural Computing and Applications (2023–2026), The Cerebellum (2023).</p>
+        <p>BMC Medical Imaging (2025), Neural Computing and Applications (2023–2025), The Cerebellum (2023).</p>
     </div>
     <div class="highlight-card">
         <div class="highlight-num">04</div>
-        <div class="highlight-label">Full Professor &amp; Director</div>
-        <p>Faculty of Engineering, Universidad de Holguín (2015-present), and Director of the Centre for CADCAM Studies (2023–present).</p>
+        <div class="highlight-label">Director &amp; Professor</div>
+        <p>Faculty of Engineering, Universidad de Holguín (2015–present), and Director of the Centre for CAD/CAM Studies (2023–present).</p>
     </div>
 </section>
 
@@ -50,36 +51,79 @@ description: AI Medical Imaging & 3D Data Processing Specialist
     <h2>Core Specializations</h2>
     <div class="skills-grid">
         <div class="skill-category">
-            <h3><span class="skill-index">01</span>Medical Imaging &amp; AI</h3>
+            <h3><span class="skill-index">01</span>AI &amp; Medical Imaging</h3>
             <ul class="skill-list">
                 <li>Brain MRI Processing &amp; Segmentation</li>
-                <li>3D Convolutional Neural Networks (3D CNN)</li>
-                <li>Disease Detection (Ataxia, Neurodegeneration)</li>
-                <li>Clinical Image Analysis Pipelines</li>
+                <li>3D Convolutional &amp; Quaternion Neural Networks</li>
+                <li>Neurodegenerative Disease Analysis (SCA2)</li>
+                <li>Scientific Research &amp; Reproducible Pipelines</li>
             </ul>
         </div>
         <div class="skill-category">
-            <h3><span class="skill-index">02</span>3D Data Processing</h3>
+            <h3><span class="skill-index">02</span>3D Vision &amp; Energy</h3>
             <ul class="skill-list">
-                <li>Point Cloud Processing &amp; Analysis</li>
-                <li>Mesh Processing</li>
-                <li>Volumetric Rendering &amp; Visualization</li>
+                <li>High-Resolution 3D Mesh &amp; Point-Cloud Segmentation</li>
+                <li>Volumetric Rendering &amp; Scientific Visualization</li>
+                <li>Renewable-Energy Management Software</li>
+                <li>Applied Energy-Efficiency Solutions</li>
             </ul>
         </div>
         <div class="skill-category">
             <h3><span class="skill-index">03</span>Development Stack</h3>
             <ul class="skill-list">
-                <li><strong>Python</strong> PyTorch, TensorFlow/Keras, NumPy, SciPy</li>
-                <li><strong>Medical</strong> NiBabel, ANTsPy, PyROBEX</li>
-                <li><strong>Tools</strong> Docker, Git, Linux/Bash</li>
-                <li><strong>Languages</strong> Python, C++, Java, Rust (Learning)</li>
+                <li><strong>AI / ML</strong> PyTorch, TensorFlow/Keras, ONNX, NumPy, SciPy</li>
+                <li><strong>Medical &amp; 3D</strong> NiBabel, ANTsPy, PyROBEX, VTK, PyQt5</li>
+                <li><strong>Full-Stack</strong> TypeScript, React, Angular, .NET Core, PHP/Laravel, Electron, FastAPI, WebRTC</li>
+                <li><strong>Infra &amp; Code</strong> Docker, Git, Linux/Bash, Python, C++, Rust</li>
             </ul>
         </div>
     </div>
 </section>
 
+<section id="experience">
+    <div class="section-head">
+        <div>
+            <p class="section-index">02 · Experience</p>
+            <h2>Experience</h2>
+        </div>
+        <a class="project-btn" href="{{ '/about' | relative_url }}">Full CV</a>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-year">Remote</div>
+        <div>
+            <div class="pub-title">Artificial Intelligence Researcher — Arcad Digital Orthodontic Solutions</div>
+            <div class="pub-journal">3D computer vision and deep learning in PyTorch for automatic segmentation of individual teeth across several thousand high-resolution intraoral 3D meshes and point clouds.</div>
+        </div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-year">2023–Present</div>
+        <div>
+            <div class="pub-title">Director, Centre for CAD/CAM Studies — Universidad de Holguín</div>
+            <div class="pub-journal">Directing an engineering-oriented research center, participating in engineering projects and neurodegenerative disease research, alongside teaching as Full Professor in the Faculty of Engineering (faculty since Sep 2015) and co-supervising master's theses on neurodegenerative disease treatment with deep learning.</div>
+        </div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-year">Independent</div>
+        <div>
+            <div class="pub-title">Software Engineer (Freelance / Autónomo)</div>
+            <div class="pub-journal">Full-stack web development (AngularJS, Angular 2+, .NET Core, React.js, PHP/Laravel) and neuroscience software packages for desktop/3D visualization (Electron, VTK, PyQt5), REST ML inference (FastAPI, Docker), and model conversion/preprocessing (PyTorch, ONNX, Keras).</div>
+        </div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-year">Prior</div>
+        <div>
+            <div class="pub-title">Senior Software Developer — DigitalProjeX</div>
+            <div class="pub-journal">Research and development of WebRTC applications and web development with Angular 2+.</div>
+        </div>
+    </div>
+</section>
+
 <section id="projects">
-    <p class="section-index">02 · Selected work</p>
+    <p class="section-index">03 · Selected work</p>
     <h2>Featured Projects</h2>
 
     <div class="project-list">
@@ -91,7 +135,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
             <div class="project-header">
                 <span class="project-title"><a href="https://github.com/robbinc91/mipaim_unet">MIPAIM-UNET</a></span>
             </div>
-            <p>Advanced 3D UNet architectures designed for precise <strong>brain MRI segmentation</strong> tailored for clinical research applications.</p>
+            <p>Advanced 3D U-Net architectures designed for precise <strong>brain MRI segmentation</strong> tailored for clinical research applications.</p>
             <div class="project-tech">Python / TensorFlow / Keras / 3D CNN</div>
         </div>
 
@@ -100,10 +144,10 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                 <img class="project-card-img" src="{{ '/assets/images/qcnn.png' | relative_url }}" alt="Standard and quaternion-processed brain MRI slices side by side" width="1088" height="608" loading="lazy">
             </div>
             <div class="project-header">
-                <span class="project-title"><a href="https://github.com/robbinc91/cnn_vs_qcnn_medical_imaging">CNN vs. QCNN Medical Imaging</a></span>
+                <span class="project-title"><a href="https://github.com/robbinc91/qcnn-vs-cnn-medical-imaging">QCNN vs. CNN Medical Imaging</a></span>
             </div>
-            <p>A comparative study and implementation of traditional UNet versus <strong>Quaternion-based UNet</strong> for enhanced medical image segmentation performance.</p>
-            <div class="project-tech">Python / TensorFlow / QCNN / Research</div>
+            <p>Systematic 13-model benchmark of <strong>classical, quaternion, and quantum CNNs</strong> across 2D and 3D brain MRI segmentation with statistical testing.</p>
+            <div class="project-tech">PyTorch / PennyLane / Qiskit / 3D MRI</div>
         </div>
 
         <div class="project-card">
@@ -151,8 +195,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                     <a class="project-btn" href="https://future-energy-management.netlify.app/" target="_blank" rel="noopener noreferrer">Live preview</a>
                 </div>
                 <p class="live-pip">Live</p>
-                <p>A live application for the management of renewable energy sources. The repository is private.</p>
-                <p class="project-note">Free ngrok tunnel. Click <strong>Access</strong> on the warning page to enter the app.</p>
+                <p>Web application for managing renewable energy sources, exploring monitoring and planning workflows for sustainable energy systems.</p>
                 <div class="project-tech">Private repository · Live preview</div>
             </div>
         </div>
@@ -173,49 +216,18 @@ description: AI Medical Imaging & 3D Data Processing Specialist
             </div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card project-card--lead" id="cecadcam">
             <div class="project-media">
                 <img class="project-card-img" src="{{ '/assets/images/cecadcam.png' | relative_url }}" alt="CNC machining center in an engineering workshop" width="1088" height="608" loading="lazy">
             </div>
-            <div class="project-header">
-                <span class="project-title"><a href="https://github.com/robbinc91/cecadcam-info">CE CAD/CAM Info</a></span>
-                <a href="https://cecadcam-uho.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn">Live Preview</a>
+            <div class="project-body">
+                <div class="project-header">
+                    <span class="project-title"><a href="https://github.com/robbinc91/cecadcam-info">CE CAD/CAM Info</a></span>
+                    <a href="https://cecadcam-uho.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn">Live Preview</a>
+                </div>
+                <p>Informational website for the Study Center CAD/CAM at the Universidad de Holguín.</p>
+                <div class="project-tech">HTML5 / CSS3 / JavaScript</div>
             </div>
-            <p>Informational website for the Suty Center CAD/CAM at the University of Holguín.</p>
-            <div class="project-tech">HTML5 / CSS3 / JavaScript</div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <img class="project-card-img" src="{{ '/assets/images/coj.png' | relative_url }}" alt="Terminal showing an accepted competitive programming solution" width="1088" height="608" loading="lazy">
-            </div>
-            <div class="project-header">
-                <span class="project-title"><a href="https://github.com/robbinc91/coj-solutions">COJ solutions</a></span>
-            </div>
-            <p>My accepted solutions for the competitive programming problems from the Caribbean Online Judge (COJ).</p>
-            <div class="project-tech">C++ / C / Python / Java</div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <img class="project-card-img" src="{{ '/assets/images/nlp.png' | relative_url }}" alt="Document text with colored word segmentation highlights" width="1088" height="608" loading="lazy">
-            </div>
-            <div class="project-header">
-                <span class="project-title"><a href="https://github.com/robbinc91/himm-crf-nlp-text-segmentation">CRF and HMM for NLP</a></span>
-            </div>
-            <p>A very old implementation of Hidden Markov Models (HMM) and Conditional Random Fields (CRF) for multilingual text segmentation.</p>
-            <div class="project-tech">NLP / HMM / CRF / Python / NumPy</div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-media">
-                <img class="project-card-img" src="{{ '/assets/images/rust.png' | relative_url }}" alt="Terminal displaying Rust source code" width="1088" height="608" loading="lazy">
-            </div>
-            <div class="project-header">
-                <span class="project-title"><a href="https://github.com/robbinc91/sololearn-rust">Rust learning journey</a></span>
-            </div>
-            <p>Rust Learning Journey.</p>
-            <div class="project-tech">Rust / Learning</div>
         </div>
 
     </div>
@@ -224,7 +236,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 </section>
 
 <section id="publications">
-    <p class="section-index">03 · Record</p>
+    <p class="section-index">04 · Record</p>
     <h2>Selected Publications</h2>
 
     <div class="pub-item">
@@ -237,10 +249,10 @@ description: AI Medical Imaging & 3D Data Processing Specialist
     </div>
 
     <div class="pub-item">
-        <div class="pub-year">2024</div>
+        <div class="pub-year">2025</div>
         <div>
             <div class="pub-title">Automated Thalamic Nuclei Segmentation from Brain T1-W MRI Using Convolutional Neural Networks</div>
-            <div class="pub-journal">A Cross-Disciplinary Exploration of STEM. STEMEPS 2024. Springer Proceedings in Materials, vol 85. Springer, Cham (2024)</div>
+            <div class="pub-journal">A Cross-Disciplinary Exploration of STEM. STEMEPS 2024. Springer Proceedings in Materials, vol 85. Springer, Cham (2025)</div>
             <a class="pub-doi" href="https://doi.org/10.1007/978-3-031-99987-1_43">DOI 10.1007/978-3-031-99987-1_43</a>
         </div>
     </div>
@@ -277,10 +289,10 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 <section id="talks">
     <div class="section-head">
         <div>
-            <p class="section-index">04 · Talks</p>
+            <p class="section-index">05 · Talks</p>
             <h2>Presentations</h2>
         </div>
-        <a class="project-btn" href="{{ '/assets/pdf/cv.pdf' | relative_url }}" download>Download CV (PDF)</a>
+        <a class="project-btn" href="{{ '/about' | relative_url }}">View Full CV</a>
     </div>
 
     <div class="pub-item">
@@ -295,7 +307,7 @@ description: AI Medical Imaging & 3D Data Processing Specialist
         <div class="pub-year">2025</div>
         <div>
             <div class="pub-title">AI tools for MRI segmentation</div>
-            <div class="pub-journal">Exociencia Holguín, Cuba (May 2025)</div>
+            <div class="pub-journal">Expociencia Holguín, Cuba (May 2025)</div>
         </div>
     </div>
 
@@ -319,9 +331,9 @@ description: AI Medical Imaging & 3D Data Processing Specialist
 <section id="contact">
     <div class="contact-layout">
         <div>
-            <p class="section-index">05 · Correspondence</p>
+            <p class="section-index">06 · Correspondence</p>
             <h2>Connect</h2>
-            <p class="contact-lead">Open to collaborations in medical AI, neuroimaging research, and 3D data analysis.</p>
+            <p class="contact-lead">Open to international research and engineering opportunities as well as scientific collaborations in medical AI, neuroimaging, 3D computer vision, and renewable energy.</p>
         </div>
         <div class="contact-links">
             <a class="contact-btn" href="mailto:robbinc91@gmail.com">
@@ -336,16 +348,28 @@ description: AI Medical Imaging & 3D Data Processing Specialist
                     GitHub
                 </span>
             </a>
-            <a class="contact-btn" href="https://linkedin.com/in/robin-cabeza-ruiz-50575b113/">
+            <a class="contact-btn" href="https://www.linkedin.com/in/robin-cabeza-ruiz-50575b113/">
                 <span>
                     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
                     LinkedIn
                 </span>
             </a>
-            <a class="contact-btn" href="https://scholar.google.com/citations?user=MAtFl38AAAAJ&hl">
+            <a class="contact-btn" href="https://scholar.google.com/citations?user=MAtFl38AAAAJ">
                 <span>
                     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
                     Google Scholar
+                </span>
+            </a>
+            <a class="contact-btn" href="https://orcid.org/0000-0003-4719-8264">
+                <span>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>
+                    ORCID
+                </span>
+            </a>
+            <a class="contact-btn" href="https://www.researchgate.net/profile/Robin-Cabeza-Ruiz">
+                <span>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.586 0c-.818 0-1.508.19-2.073.565-.563.377-.97.936-1.213 1.68a3.193 3.193 0 0 0-.112.437 8.365 8.365 0 0 0-.078.53 9 9 0 0 0-.05.727c-.01.282-.013.621-.013 1.016a31.121 31.121 0 0 0 .014 1.017 9 9 0 0 0 .05.727 7.946 7.946 0 0 0 .077.53h-.005a3.334 3.334 0 0 0 .113.438c.245.743.65 1.303 1.214 1.68.565.376 1.256.564 2.075.564.8 0 1.536-.213 2.105-.603.57-.39.94-.916 1.175-1.65.076-.235.135-.558.177-.93a10.9 10.9 0 0 0 .043-1.207v-.82c0-.095-.047-.142-.14-.142h-3.064c-.094 0-.14.047-.14.141v.956c0 .094.046.14.14.14h1.666c.056 0 .084.03.084.086 0 .36 0 .62-.036.865-.038.244-.1.447-.147.606-.108.385-.348.664-.638.876-.29.212-.738.35-1.227.35-.545 0-.901-.15-1.21-.353-.306-.203-.517-.454-.67-.915a3.136 3.136 0 0 1-.147-.762 17.366 17.366 0 0 1-.034-.656c-.01-.26-.014-.572-.014-.939a26.401 26.401 0 0 1 .014-.938 15.821 15.821 0 0 1 .035-.656 3.19 3.19 0 0 1 .148-.76 1.89 1.89 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352.508 0 .815.096 1.144.303.33.207.528.492.764.925.047.094.111.118.198.07l1.044-.43c.075-.048.09-.115.042-.199a3.549 3.549 0 0 0-.466-.742 3 3 0 0 0-.679-.607 3.313 3.313 0 0 0-.903-.41A4.068 4.068 0 0 0 19.586 0zM8.217 5.836c-1.69 0-3.036.086-4.297.086-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.716-.029 1.86-.029 3.007-.029 1.261 0 2.607.086 4.297.086v-.832l-1.146-.2c-.744-.143-1.174-.486-1.174-2.263v-4.96h1.976c.974 0 1.49.144 1.948.831l2.893 4.358c1.261 1.92 2.407 2.55 4.297 2.55.687 0 1.375-.115 1.805-.315v-.774c-.974-.086-1.662-.716-2.435-1.89l-2.664-4.014c-.63-.945-1.261-1.375-1.948-1.633v-.058c2.005-.372 3.552-1.748 3.552-3.956 0-2.55-1.92-3.754-5.242-3.754zm-.172 1.26c1.862 0 2.95.889 2.95 2.665 0 1.748-1.203 2.75-3.122 2.75H5.897V7.211c.515-.057 1.318-.115 2.148-.115z"/></svg>
+                    ResearchGate
                 </span>
             </a>
         </div>
